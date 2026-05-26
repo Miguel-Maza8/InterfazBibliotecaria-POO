@@ -481,6 +481,7 @@ public class InterfazBibliotecaria {
         });
         
         opcion5.addActionListener(eventoInventario ->{
+            ventana2.setVisible(false);
             Ventana ventanaInventario = new Ventana("Revisar inventario", 650,500);
             ventanaInventario.setLayout(new BorderLayout());
             Panel principalIn = new Panel();
