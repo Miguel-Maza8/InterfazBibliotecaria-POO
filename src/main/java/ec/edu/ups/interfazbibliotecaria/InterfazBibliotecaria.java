@@ -175,7 +175,7 @@ public class InterfazBibliotecaria {
              registrarUsuario.addWindowListener(new WindowAdapter(){
              @Override
              public void windowClosing(WindowEvent e) {
-
+                registrarUsuario.setVisible(false);
                 ventana2.setVisible(true);
              }
              });
@@ -240,7 +240,7 @@ public class InterfazBibliotecaria {
                  ventanaDireccion.addWindowListener(new WindowAdapter(){
                  @Override
                  public void windowClosing(WindowEvent e) {
-
+                      ventanaDireccion.setVisible(false);
                       registrarUsuario.setVisible(true);
                  }
                 });
@@ -325,7 +325,7 @@ public class InterfazBibliotecaria {
             ventanaLibro.addWindowListener(new WindowAdapter(){
             @Override
             public void windowClosing(WindowEvent e) {
-
+                ventanaLibro.setVisible(false);
                 ventana2.setVisible(true);
             }
              });
@@ -393,7 +393,7 @@ public class InterfazBibliotecaria {
            ventanaAutor.addWindowListener(new WindowAdapter(){
             @Override
             public void windowClosing(WindowEvent e) {
-
+                ventanaAutor.setVisible(false);
                 ventana2.setVisible(true);
             }
              });
@@ -468,7 +468,7 @@ public class InterfazBibliotecaria {
         ventanaPrestamo.addWindowListener(new WindowAdapter(){
             @Override
             public void windowClosing(WindowEvent e) {
-
+                ventanaPrestamo.setVisible(false);
                 ventana2.setVisible(true);
             }
              });
@@ -528,7 +528,7 @@ public class InterfazBibliotecaria {
             ventanaInventario.addWindowListener(new WindowAdapter(){
             @Override
             public void windowClosing(WindowEvent e) {
-
+                ventanaInventario.setVisible(false);
                 ventana2.setVisible(true);
             }
              });

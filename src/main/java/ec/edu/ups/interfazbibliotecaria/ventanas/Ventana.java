@@ -4,7 +4,7 @@
  */
 package ec.edu.ups.interfazbibliotecaria.ventanas;
 
-import java.awt.BorderLayout;
+
 import java.awt.Frame;
 
 /**
